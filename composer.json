@@ -8,7 +8,7 @@
     ],
     "type": "magento2-module",
     "license": "proprietary",
-    "version": "1.2.2",
+    "version": "1.2.3",
     "require": {
         "php": "~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "magento/framework": "^103.0",
@@ -19,7 +19,8 @@
         "magento/module-catalog": "^104.0",
         "magento/module-customer": "^103.0",
         "magento/module-widget": "^101.2",
-        "magento/module-ui": "^101.2"
+        "magento/module-ui": "^101.2",
+        "maxcode/module-core": "^1.0.11"
     },
     "suggest": {
         "maxcode/module-ai-assistant": "An AI shopping assistant (it reads Mageprince and MageWorx FAQ today; a source for this module is planned)"

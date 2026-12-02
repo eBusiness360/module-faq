@@ -17,7 +17,7 @@
 
 ## What it does
 
-Two FAQ modules to feed and display is unmanageable: Maxcode FAQ is **the only FAQ module** of the store, and it replaces Mageprince FAQ and MageWorx FAQ. It depends on no other Maxcode module and on no theme: the markup is neutral, accessible HTML (`details` / `summary`), the style is a few CSS variables, and nothing requires Luma or Hyvä (tested under Swissup Breeze).
+Two FAQ modules to feed and display is unmanageable: Maxcode FAQ is **the only FAQ module** of the store, and it replaces Mageprince FAQ and MageWorx FAQ. It depends on no theme: the markup is neutral, accessible HTML (`details` / `summary`), the style is a few CSS variables, and nothing requires Luma or Hyvä (tested under Swissup Breeze).
 
 - **Groups and questions.** A question has a default text and, if you want, **one text per store view** (question and answer together); it is visible in **all views** or the ones you tick, and, if you wish, **only for some customer groups**. It belongs to **one or several groups** ("Delivery", "Payment"...), has a sort order and a status, **active** or **draft** (a draft is never shown). Answers are written in Magento's HTML editor.
 - **A FAQ page**, at the address you choose, per store view (`faq`, `help/faq`...), with its title and meta description. Questions are listed by group.

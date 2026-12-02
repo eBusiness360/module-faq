@@ -10,6 +10,7 @@
             <module name="Magento_Catalog"/>
             <module name="Magento_Customer"/>
             <module name="Magento_Widget"/>
+            <module name="Maxcode_Core"/>
         </sequence>
     </module>
 </config>

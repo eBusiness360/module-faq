@@ -87,7 +87,7 @@
 
     <!--
         Déclaration pour Maxcode_Core : bloc « À propos » en haut de la page de configuration du module
-        (onglet Maxcode). Sans Maxcode_Core, ce bloc est simplement ignoré.
+        (onglet Maxcode).
     -->
     <type name="Maxcode\Core\Model\Intro\IntroPool">
         <arguments>

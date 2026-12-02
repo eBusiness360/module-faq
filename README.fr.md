@@ -17,7 +17,7 @@
 
 ## Ce que fait le module
 
-Deux modules de FAQ à nourrir et à afficher, c'est ingérable : Maxcode FAQ est **le seul module de FAQ** de la boutique, et il remplace Mageprince FAQ et MageWorx FAQ. Il ne dépend d'aucun autre module Maxcode et d'aucun thème : le balisage est du HTML neutre et accessible (`details` / `summary`), le style tient en quelques variables CSS, et rien n'exige Luma ni Hyvä (testé sous Swissup Breeze).
+Deux modules de FAQ à nourrir et à afficher, c'est ingérable : Maxcode FAQ est **le seul module de FAQ** de la boutique, et il remplace Mageprince FAQ et MageWorx FAQ. Il ne dépend d'aucun thème : le balisage est du HTML neutre et accessible (`details` / `summary`), le style tient en quelques variables CSS, et rien n'exige Luma ni Hyvä (testé sous Swissup Breeze).
 
 - **Des groupes et des questions.** Une question a un texte par défaut et, si vous voulez, **un texte par vue de magasin** (question et réponse ensemble) ; elle est visible dans **toutes les vues** ou dans celles que vous cochez, et, si vous le voulez, **seulement pour certains groupes de clients**. Elle appartient à **un ou plusieurs groupes** (« Livraison », « Paiement »...), a un ordre de tri et un statut **actif** ou **brouillon** (un brouillon n'est jamais affiché). Les réponses s'écrivent dans l'éditeur HTML de Magento.
 - **Une page FAQ**, à l'adresse que vous voulez, par vue de magasin (`faq`, `aide/faq`...), avec son titre et sa méta-description. Les questions y sont classées par groupe.
